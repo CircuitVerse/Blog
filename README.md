@@ -40,3 +40,15 @@ Some common Hugo ShortCodes that might come in handy while writing a blog post:
 ```html
 {{< video src="/path/to/video.mp4" type="video/mp4" preload="auto" >}}
 ```
+
+3. Render raw HTML
+
+Hugo escapes raw HTML written directly in Markdown. Wrap trusted HTML in the `rawhtml` shortcode:
+
+```html
+{{< rawhtml >}}
+<div class="custom-html">
+  <p>Trusted HTML markup.</p>
+</div>
+{{< /rawhtml >}}
+```
