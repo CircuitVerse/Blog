@@ -213,3 +213,8 @@ textarea.form-control:focus {
   border-color: #40ba84;
   box-shadow: 0 0 0 0.2rem rgba(64, 186, 132, 0.25);
 }
+/* Fix excessive spacing in contact message box */
+textarea.form-control {
+  height: 120px;
+  line-height: 1.5;
+}
