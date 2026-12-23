@@ -108,3 +108,5 @@ link = "https://github.com/Circuitverse/Circuitverse"
 [[params.social]]
 icon = "ti-linkedin" # themify icon pack https://themify.me/themify-icons
 link = "https://www.linkedin.com/company/circuitverse"
+[[params.plugins.css]]
+link = "css/contact-form.css"
