@@ -1,5 +1,5 @@
 +++
-title = "Abhishek zade"
+title = "Abhishek Zade"
 image = "/images/authors/abhishekzade.png"
 description = "Front end developer"
 +++
