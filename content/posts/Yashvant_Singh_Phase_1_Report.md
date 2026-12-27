@@ -53,7 +53,7 @@ CircuitVerse Mobile brings the popular digital logic simulator to mobile devices
 - We improved form validation with clear requirements
 - We implemented smoother focus management between fields
 
-![update_profile](/images/Yashvant_Singh/Phase_1/update_profile.png)
+![update_profile](/images/Yashvant_Singh/Phase_1/update_profile.jpg)
 
 **PR:** [Improved Profile Editing with Enhanced Typeahead and UI Fixes #378](https://github.com/CircuitVerse/mobile-app/pull/378)
 
@@ -126,11 +126,11 @@ CircuitVerse Mobile brings the popular digital logic simulator to mobile devices
 
 Click on Releases:
 
-![release_1](/images/Yashvant_Singh/Phase_1/release_1.jpg)
+![release_1](/images/Yashvant_Singh/Phase_1/release_1.png)
 
 Go to assets and download the APK:
 
-![release_2](/images/Yashvant_Singh/Phase_1/release_2.jpg)
+![release_2](/images/Yashvant_Singh/Phase_1/release_2.png)
 
 **PR:** [Enhance CI with automated releases #398](https://github.com/CircuitVerse/mobile-app/pull/398)
 

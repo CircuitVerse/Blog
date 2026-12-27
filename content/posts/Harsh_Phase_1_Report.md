@@ -79,7 +79,7 @@ The primary motivation behind these UI revamps was to modernize the platform’s
 
 #### Landing Page
 
-{{< video src="/videos/Harsh_Bhadu_GSoC_2025/landing-page.mov" controls=true preload=true >}}
+{{< video src="/videos/Harsh_Bhadu_GSoC_2025/landing-page.mp4" type="video/mp4" controls=true preload=true >}}
 
 ### RTL Support
 
